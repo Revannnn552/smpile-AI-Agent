@@ -1,0 +1,34 @@
+from openai import OpenAI
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+api_key = os.getenv("API_KEY")
+
+client = OpenAI(
+    api_key=api_key,
+    base_url="https://openrouter.ai/api/v1"
+)
+
+while True:
+    question = input("You: ")
+    print("Thinking...\n")
+    response = client.chat.completions.create(
+        model="openai/gpt-4.1-mini",
+        messages=[
+            {
+                "role": "system",
+                "content": "You are a helpful educational tutor."
+            },
+            {
+                "role": "user",
+                "content": question
+            }
+        ],
+        max_tokens=300
+    )
+    answer = response.choices[0].message.content
+
+    print("\nAI:", answer)
+    print("\n-------------------\n")
