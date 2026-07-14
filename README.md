@@ -1,7 +1,3 @@
-İngilis dilində, GitHub layihənin əsas səhifəsində (`README.md` faylında) paylaşıla biləcək şəkildə peşəkar bir təlimat hazırladım. Bu mətni birbaşa kopyalayıb layihənə əlavə edə bilərsən:
-
----
-
 ## 🚀 Getting Started & Setup
 
 This project requires an **OpenRouter API Key** to function properly. Since configuration files containing sensitive keys are not tracked by Git for security reasons, you will need to set up your own environment file locally.
